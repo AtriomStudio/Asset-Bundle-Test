@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "channels": [
+    {
+      "name": "production",
+      "playerVersion": "0.2.1",
+      "current": "20261009-215548",
+      "history": [
+        "20261009-212054",
+        "20261009-205622"
+      ],
+      "updatedUtc": "2026-10-09T21:58:27.483932Z"
+    },
+    {
+      "name": "production",
+      "playerVersion": "0.2.2",
+      "current": "20261202-142520",
+      "history": [
+        "20261201-093305"
+      ],
+      "updatedUtc": "2026-12-13T13:30:55.38442+03:30"
+    }
+  ],
+  "releases": [
+    {
+      "id": "20261009-205622",
+      "kind": "full",
+      "baseId": "",
+      "playerVersion": "0.2.1",
+      "catalog": [
+        "catalog_0.2.1.bin",
+        "catalog_0.2.1.hash"
+      ],
+      "publishedUtc": "2026-10-09T20:59:12.534828Z"
+    },
+    {
+      "id": "20261009-212054",
+      "kind": "full",
+      "baseId": "",
+      "playerVersion": "0.2.1",
+      "catalog": [
+        "catalog_0.2.1.bin",
+        "catalog_0.2.1.hash"
+      ],
+      "publishedUtc": "2026-10-09T21:23:37.874908Z"
+    },
+    {
+      "id": "20261009-215548",
+      "kind": "full",
+      "baseId": "",
+      "playerVersion": "0.2.1",
+      "catalog": [
+        "catalog_0.2.1.bin",
+        "catalog_0.2.1.hash"
+      ],
+      "publishedUtc": "2026-10-09T21:58:27.483732Z"
+    },
+    {
+      "id": "20261201-093305",
+      "kind": "full",
+      "baseId": "",
+      "playerVersion": "0.2.2",
+      "catalog": [
+        "catalog_0.2.2.bin",
+        "catalog_0.2.2.hash"
+      ],
+      "publishedUtc": "2026-12-09T15:08:17.087341+03:30"
+    },
+    {
+      "id": "20261202-142520",
+      "kind": "full",
+      "baseId": "",
+      "playerVersion": "0.2.2",
+      "catalog": [
+        "catalog_0.2.2.bin",
+        "catalog_0.2.2.hash"
+      ],
+      "publishedUtc": "2026-12-13T13:30:55.38442+03:30"
+    }
+  ],
+  "files": [
+    "catalogs/20261009-205622/Android/catalog_0.2.1.bin",
+    "catalogs/20261009-205622/Android/catalog_0.2.1.hash",
+    "catalogs/20261009-212054/Android/catalog_0.2.1.bin",
+    "catalogs/20261009-212054/Android/catalog_0.2.1.hash",
+    "catalogs/20261009-215548/Android/catalog_0.2.1.bin",
+    "catalogs/20261009-215548/Android/catalog_0.2.1.hash",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-02_27cf3952a95951890050c698376e8553.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-03_81c9356058a1f93bb2e624dc3862d798.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-04_a2382bd05b59ef6aa05a891d80b14ca2.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-05_5f7471d9b6b0463f069b47ffe7d54c62.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-06_eedb2117c7193974a7d0e46c3e90834a.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-07_8afbc2ef1ccd2e306fad1c68184c0bcf.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-08_d55cdd9a6cd69b94779f240827e5aaf5.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-09_b1e4ca69c07b87703a5dd3d97a39e192.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-10_bb20e3ba99cc2a0fa09a84a1877724c4.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-11_ebdf32277effb4cc6c6b3854fb08ff94.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-12_b7c9ceebf06a029c2f550ab1dbdab400.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-13_2c4ddea285a13ded883e354fdaf9d196.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-14_41d8929c84cbedc4dade39ecb353219b.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-15_427c9f4063872c268adbcdf338c43d42.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-16_630aac48d611f75d942c480c6ff8aeb7.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-17_0097081bd91a95baa2802a8e0b644bb2.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-18_7b9ca27f05611294852acd2f63260eab.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-19_91dcce2b45b4e88825eb69fca1b48d60.bundle",
+    "objects/Android/sharedassets_remote_assets_sarvin_journey_gameplay_chapter-20_8decc647b9bee8eba12eb091198c2c6b.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-001-baa37e3d_bafe4e7f1a5cf462d1ce4edcf08a83be.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-001-c3909e16_bd04baf4dd96100aafe76774d4fda228.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-002-5faabca7_429e2e84b53b4b058df2ba02d3744279.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-002-8a7103c8_f5a77e4d6e8a101817325410285d4a60.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-003-7bab0a37_b31c2ec01dfb784aa0293d6886fda71a.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-003-8202d965_7678ff9b9c2a1f0ec2b4adf6f11d70ca.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-004-d6aacc2a_3abf70eac374f106adbafbb8ff046393.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-004-ff468ae8_37ff50500cdc10dff03b915e425bf408.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-005-834a60d8_faaf56c91a854bd52f7d724e0aa712bc.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-005-b8ae411c_5fe6eae15c3a30547ce11c3dce8330b2.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-006-24c40df7_1abf17286b71dfc215844f9e64d586eb.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-006-b6024638_7978d0a4eb825a9466dff03580252ebe.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-007-1769cc82_432110ad49b1ace22f73808cf184cac9.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-007-6ec4d4fe_32afccdaf3ae6439c69281ff642a3648.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-008-3c022b92_f5e70cb71871e821a734607ace52bf31.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-008-da15a6fa_4c243395c1c594cfb99e9cf8930ca552.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-009-6590d4fb_6361121f58ee2ae045c61e55d6d37227.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-009-e6d4709b_f01b59c7d9b59b692155918a3c988f56.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-010-9f0ba19c_5e0174ec8537992c572f92259423445c.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-010-ae773400_57f74a83f3a2489683bc28a37660f9a3.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-007-1769cc82_1740dd9b6f29974d3a01c38d09a6ca7b.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-001-c3909e16_e4f2baa20ff13a8ba054827f33148e16.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-009-6590d4fb_d0e79ffa50ba40ff5794530ab5589011.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-003-8202d965_23fe06950c05f895f3c10704e77afc54.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-005-834a60d8_861709df4ffebdfcf383ce079c36a3d4.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-002-8a7103c8_4dffe7da5a2ce3e5a3f2475bd176d032.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-010-9f0ba19c_fddda4402e25b224b38e2d95ceb0e668.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-006-b6024638_f6184311302eed3a09178ca6c4a8ac0c.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-001-baa37e3d_5eb557140b16b58feaa5be84bab1ea5a.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-004-d6aacc2a_a73900a3482e32e85160a36cf9b61d95.bundle",
+    "objects/Android/sharedassets_remote_assets_shared_items-pack-008-da15a6fa_4cb6169f87e2472d51e78ccdc3dbcc91.bundle",
+    "catalogs/20261202-142520/Android/catalog_0.2.2.bin",
+    "catalogs/20261202-142520/Android/catalog_0.2.2.hash"
+  ]
+}
