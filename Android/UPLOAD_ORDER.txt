@@ -1,7 +1,0 @@
-Remote level catalog revision: 8
-Bridge player content version: 0.2.7
-
-1. Keep every previously uploaded bundle on the server.
-2. Upload new or changed bundle files first.
-3. Upload the catalog JSON after all bundles are available.
-4. Upload the catalog hash file last.
